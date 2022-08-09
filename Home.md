@@ -1,4 +1,11 @@
-                                                                ARTICAL
+                                                                    ARTICAL
+
+
+WHAT IS OBSERVABILITY : 
+
+In IT and cloud computing, observability is the ability to measure a system’s current state based on the data it generates, such as logs, metrics, and traces.
+
+Observability relies on telemetry derived from instrumentation that comes from the endpoints and services in your multi-cloud computing environments. In these modern environments, every hardware, software, and cloud infrastructure component and every container, open-source tool, and microservice generates records of every activity. The goal of observability is to understand what’s happening across all these environments and among the technologies, so you can detect and resolve issues to keep your systems efficient and reliable and your customers happy.
 
 
 WHAT ARE METRICS : 
@@ -12,6 +19,32 @@ WHY PROMETHEUS :
 Prometheus is an open-source systems monitoring and alerting toolkit originally built at SoundCloud. Since its inception in 2012, many companies and organizations have adopted Prometheus, and the project has a very active developer and user community. It is now a standalone open source project and maintained independently of any company. To emphasize this, and to clarify the project's governance structure, Prometheus joined the Cloud Native Computing Foundation (CNCF) in 2016 as the second hosted project, after Kubernetes.
 
 PROMETHEUS ARCHITECTURE : 
+
+A typical monitoring platform with Prometheus is composed of multiple tools:
+
+- Prometheus server: the main Prometheus server which scrapes and stores time series data
+
+- Client libraries: client libraries for instrumenting application code
+
+- Push gateway: a push gateway for supporting short-lived jobs
+
+- Exporters: special-purpose exporters for services like HAProxy, StatsD, Graphite, etc.
+
+- Alertmanager: an alertmanager to handle alerts
+
+HOW PROMETHEUS WORKS : 
+
+- Prometheus collects data in the form of time series. The time series are built through a pull model
+
+- The Prometheus server queries(scrape) a list of data sources (sometimes called exporters) at a specific polling frequency
+
+- Prometheus data is stored in the form of metrics, with each metric having a name that is used for referencing and querying it
+
+- Prometheus stores data locally on disk, which helps for fast data storage and fast querying but ability to store metrics in remote storage.
+
+- Each Prometheus server is standalone, not depending on network storage or other remote services.
+
+
 
 
 
