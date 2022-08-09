@@ -26,7 +26,7 @@ A typical monitoring platform with Prometheus is composed of multiple tools:
 
 - Client libraries: client libraries for instrumenting application code
 
-- Push gateway: The Prometheus Pushgateway exists to allow ephemeral and batch jobs to expose their metrics to Prometheus. Since these kinds of jobs may not exist long enough to be scraped, they can instead push their metrics to a Pushgateway. The Pushgateway then exposes these metrics to Prometheus.
+- Push gateway: a push gateway for supporting short-lived jobs
 
 - Exporters: special-purpose exporters for services like HAProxy, StatsD, Graphite, etc.
 
