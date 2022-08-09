@@ -35,7 +35,7 @@ A typical monitoring platform with Prometheus is composed of multiple tools:
 ![ARCHI](https://user-images.githubusercontent.com/73253004/183666181-9d4e2953-f38d-46ec-bc9f-9d7b889424cf.png)
 
 
-HOW PROMETHEUS WORKS : 
+# HOW PROMETHEUS WORKS : 
 
 - Prometheus collects data in the form of time series. The time series are built through a pull model
 
@@ -47,7 +47,7 @@ HOW PROMETHEUS WORKS :
 
 - Each Prometheus server is standalone, not depending on network storage or other remote services.
 
-WHY GRAFANA : 
+# WHY GRAFANA : 
 
 According to GrafanaLabs, Grafana is an open-source visualization and analytics software. No matter where your data is stored, it can be queried, visualized, and explored. In plain English, it provides you with tools to turn your time-series database (TSDB) data into beautiful graphs and visualizations
 
