@@ -1,4 +1,4 @@
-                                                                    ARTICAL
+                                                                 ARTICAL
 
 
 WHAT IS OBSERVABILITY : 
@@ -43,6 +43,14 @@ HOW PROMETHEUS WORKS :
 - Prometheus stores data locally on disk, which helps for fast data storage and fast querying but ability to store metrics in remote storage.
 
 - Each Prometheus server is standalone, not depending on network storage or other remote services.
+
+WHY GRAFANA : 
+
+According to GrafanaLabs, Grafana is an open-source visualization and analytics software. No matter where your data is stored, it can be queried, visualized, and explored. In plain English, it provides you with tools to turn your time-series database (TSDB) data into beautiful graphs and visualizations
+
+Companies use Grafana to monitor their infrastructure and log analytics, predominantly to improve their operational efficiency. Dashboards make tracking users and events easy as it automates the collection, management, and viewing of data.
+
+
 
 
 
