@@ -1,4 +1,4 @@
-                                                                 ARTICAL
+                                                             ARTICAL
 
 
 WHAT IS OBSERVABILITY : 
@@ -49,6 +49,9 @@ WHY GRAFANA :
 According to GrafanaLabs, Grafana is an open-source visualization and analytics software. No matter where your data is stored, it can be queried, visualized, and explored. In plain English, it provides you with tools to turn your time-series database (TSDB) data into beautiful graphs and visualizations
 
 Companies use Grafana to monitor their infrastructure and log analytics, predominantly to improve their operational efficiency. Dashboards make tracking users and events easy as it automates the collection, management, and viewing of data.
+
+
+![prometheus](https://user-images.githubusercontent.com/73253004/183665944-484d6b3b-c72d-40fb-a8c0-9b8adf9679f1.png)
 
 
 
