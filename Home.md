@@ -32,6 +32,9 @@ A typical monitoring platform with Prometheus is composed of multiple tools:
 
 - Alertmanager: an alertmanager to handle alerts
 
+![ARCHI](https://user-images.githubusercontent.com/73253004/183666181-9d4e2953-f38d-46ec-bc9f-9d7b889424cf.png)
+
+
 HOW PROMETHEUS WORKS : 
 
 - Prometheus collects data in the form of time series. The time series are built through a pull model
@@ -51,7 +54,7 @@ According to GrafanaLabs, Grafana is an open-source visualization and analytics 
 Companies use Grafana to monitor their infrastructure and log analytics, predominantly to improve their operational efficiency. Dashboards make tracking users and events easy as it automates the collection, management, and viewing of data.
 
 
-![prometheus](https://user-images.githubusercontent.com/73253004/183665944-484d6b3b-c72d-40fb-a8c0-9b8adf9679f1.png)
+
 
 
 
