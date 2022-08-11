@@ -50,8 +50,7 @@ Alertmanager is responsible for managing the alerts sent by the clients. It chec
 
 
 
-![ARCHI](https://user-images.githubusercontent.com/73253004/183666181-9d4e2953-f38d-46ec-bc9f-9d7b889424cf.png)
-
+![Prometheus-Server_Chart](https://user-images.githubusercontent.com/73253004/184132810-70d83ab7-a698-4e7d-b730-2d721ccb4a75.png)
 
 # HOW PROMETHEUS WORKS : 
 
@@ -67,11 +66,13 @@ Alertmanager is responsible for managing the alerts sent by the clients. It chec
 
 # WHY GRAFANA : 
 
-According to GrafanaLabs, Grafana is an open-source visualization and analytics software. No matter where your data is stored, it can be queried, visualized, and explored. In plain English, it provides you with tools to turn your time-series database (TSDB) data into beautiful graphs and visualizations
+- According to GrafanaLabs, Grafana is an open-source visualization and analytics software. No matter where your data is stored, it can be queried, visualized, and explored. In plain English, it provides you with tools to turn your time-series database (TSDB) data into beautiful graphs and visualizations
 
-Companies use Grafana to monitor their infrastructure and log analytics, predominantly to improve their operational efficiency. Dashboards make tracking users and events easy as it automates the collection, management, and viewing of data.
+- Companies use Grafana to monitor their infrastructure and log analytics, predominantly to improve their operational efficiency. Dashboards make tracking users and events easy as it automates the collection, management, and viewing of data.
 
-Grafana(https://grafana.com/grafana/) allows you to query, visualize, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data driven culture.
+- Grafana allows you to query, visualize, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data driven culture.
+
+
 
 
 
