@@ -22,15 +22,33 @@ Prometheus is an open-source systems monitoring and alerting toolkit originally 
 
 A typical monitoring platform with Prometheus is composed of multiple tools:
 
-- Prometheus server: the main Prometheus server which scrapes and stores time series data
+## Prometheus server : 
 
-- Client libraries: client libraries for instrumenting application code
+The server is the brain of any web or mobile application. Prometheus server does the same for Prometheus services or clusters. It collects multi-dimensional data in time series and then analyzes and aggregates the collected data. The process of collecting metrics is called scraping. 
 
-- Push gateway: a push gateway for supporting short-lived jobs
+The Prometheus server automatically pulls metrics from the targets; hence the user does not need to push metrics for analysis. This eases the client’s task to a great extent because pushing metrics every time is tedious. The only thing you have to do is to expose metrics such that Prometheus can access them. You just need to create an HTTP endpoint with /metrics, which returns the complete set of metrics.
 
-- Exporters: special-purpose exporters for services like HAProxy, StatsD, Graphite, etc.
+## Client libraries: 
 
-- Alertmanager: an alertmanager to handle alerts
+Client libraries are generally available for all of the major programming languages. In response to HTTP requests, client libraries take care of the details such as safety of the threads, bookkeeping, and the format of Prometheus text exposition. Since metrics-based monitoring does not monitor individual events, the more events you have, the more client library storage you use.
+
+## Push gateway :
+
+The Prometheus server alone would not scrape all kinds of metrics; some require extra mechanics. Prometheus Gateway is the intermediary source used for metrics from those jobs which can not be scraped by usual methods. There are certain drawbacks to using Prometheus Gateway blindly:
+
+- When you are opening multiple instances through a Prometheus Gateway, It creates a point of failure and can be a bottleneck.
+- You could not use Prometheus automatic instance health monitoring.
+- The push gateway always exposes the data collected to the Prometheus for any reason,  and we can not delete that information manually from the Gateway’s API.
+
+## Exporters: 
+
+Prometheus targets represent how Prometheus extracts metrics from a different resource. In many cases, the metrics are exposed by the services themselves, such as Kubernetes. In this case, Prometheus collects metrics directly. But in some instances, like in unexposed services, Prometheus has to use exporters. Exporters are some programs that extract data from a service and then convert them into Prometheus formats.
+
+## Alertmanager: 
+
+Alertmanager is responsible for managing the alerts sent by the clients. It checks for supplication, groups the signals, and routes them to the correct application like email, Pagerduty, Opsgenie, etc. It also checks for when it should keep alerts off and when not. 
+
+
 
 ![ARCHI](https://user-images.githubusercontent.com/73253004/183666181-9d4e2953-f38d-46ec-bc9f-9d7b889424cf.png)
 
