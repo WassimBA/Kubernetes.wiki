@@ -71,6 +71,7 @@ According to GrafanaLabs, Grafana is an open-source visualization and analytics 
 
 Companies use Grafana to monitor their infrastructure and log analytics, predominantly to improve their operational efficiency. Dashboards make tracking users and events easy as it automates the collection, management, and viewing of data.
 
+Grafana(https://grafana.com/grafana/) allows you to query, visualize, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data driven culture.
 
 
 
