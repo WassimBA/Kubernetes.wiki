@@ -75,6 +75,206 @@ Alertmanager is responsible for managing the alerts sent by the clients. It chec
 
 
 
+Monitoring 
+
+Monitoring is a crucial feature for any successful company in a disputed market. It allows companies to understand application and user behavior quickly, identify bugs, and scale an application due to usage as needed. Due to the increasing number of services running in a distributed manner, observability tools have become important for dev (and DevOps) teams as systems became too hard to be monitored manually. 
+
+principe et objectif du monitoring :  
+
+  
+
+Computer systems are vital to the operations of any sized company. 
+
+Monitoring these important systems is extremely important and is a key component of any computer system.  Monitoring a computer system typically includes installing management software on a device that sends alerts to a System Administrator about any issues that the device may be experiencing.  While the sheer importance of these systems is worth monitoring alone, security, data gathering and proactive response are additional reasons why to monitor a computer network. 
+
+  
+
+How is a good monitoring system helping your company? 
+
+  
+
+These are the benefits that come from a good monitoring service: 
+
+1. Monitoring devices and systems improves the use of the hardware of your company 
+
+Through the control of its good operation, an it monitoring system allows you to take advantage of all your hardware resources. 
+
+If, for example, a computer or any device is not working properly, the monitoring tool will detect it, give notice of it and then, it will be repaired or replaced. 
+
+That decision is not going to happen unless IT managers know that a device or computer is failing. 
+
+  
+
+3.IT monitoring improves your customer service and corporate image 
+
+By avoiding falls in the service and minimizing the time of resolution, the overall customer service will be improved. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+4. Systems monitoring saves time on controlling your infrastructure 
+
+As the monitoring system will take care of your infrastructure, you will be able to spend your resources in a more efficient way. 
+
+Your qualified staff will be able to devote more time to other tasks, knowing that, if a problem arises, you will receive the corresponding alerts. 
+
+  
+
+Most common features of a monitoring system: 
+
+1. Real time analysis 
+
+A good system will offer a continuous monitoring, which has no delays, or at least those delays are minimum. 
+
+  
+
+2. System alerts 
+
+Once a particular event happens, a notice, which will reach the right people, will be generated. 
+
+  
+
+Alerts can normally be configured so that the event that triggers them can be chosen by its owner. 
+
+  
+
+4. Visual data and graphic display 
+
+In order to facilitate the analysis of the data provided, monitoring tools need to create graphs with the data provided. 
+
+  
+
+These graphs will be preferably friendly and easy to understand, so their key users and responsables can understand data as it comes. 
+
+  
+
+8. User-type based profiles 
+
+In all kinds of companies, even smaller ones, not all the roles must been able to access all data. 
+
+The data access must be defined by each user, depending on the permissions available for them. 
+
+ 
+
+ 
+
+What is Prometheus? 
+
+Prometheus is an independent open-source tool for monitoring and maintaining your application. SoundCloud initially developed the tool, and due to adoption by several organizations after 2012, it has fostered a very active developer and user community. Later in 2016, it joined the Cloud Native Computing Foundation as a second-hosted project after Kubernetes. Currently, it is independent and not owned by any company. 
+
+There are various tools for monitoring software, but Prometheus is definitely a favorite tool for monitoring different metrics for your application. It allows you to collect metrics, process, filter, aggregate, and finally represent them in a human-readable format. In Prometheus, your whole project is centralized, and you can control the application from a single server and view the metrics on an HTTP endpoint on your web browser. 
+
+Although you can use Prometheus for any application, people mainly use it for the Kubernetes application because many features of Prometheus perfectly match with Kubernetes. For example, multi-dimensional data, the format of metrics and service discovery, etc. Hence most of the Kubernetes application is monitored using Prometheus. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Why Use Prometheus for Kubernetes Monitoring? 
+
+Prometheus is a common choice for Kubernetes monitoring, because it was built for a cloud-native environment. Here are several key benefits of using Prometheus to monitor Kubernetes workloads: 
+
+Multidimensional data model – The use of key-value pairs creates a similarity to how Kubernetes uses labels to organize infrastructure metadata. This similarity ensures time-series data can be collected and analyzed accurately by Prometheus. 
+
+Accessible format and protocols – Prometheus enables easy and simple exposure of metrics. It ensures metrics are human-readable and can be published via standard HTTP transport. 
+
+Service discovery – Prometheus server periodically scrapes targets. Services and applications do not have to constantly emit data—metrics are pulled, instead of pushed. Prometheus servers can employ several techniques to auto-discover scrape targets. You can, for example, configure the servers to filter and match container metadata. 
+
+Modular and highly available components – Composable services are responsible for performing metric collection, graphical visualization, alerting, and more. Each of these services support sharding and redundancy. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Prometheus architecture : 
+
+Prometheus server 
+
+The Prometheus server is where the data is stored, with many nodes to scale the influx of data “received.” Applications don’t send data to Prometheus; it is Prometheus that pulls data from the monitored systems. Of course, not all apps are well suited for a pull scheme, so it is possible to create a push gateway to serve as an intermediate service. The push service can also be used for a short-lived process like a serverless application, which is created and destroyed too fast to be discovered by the server without having its data pushed. 
+
+Targets 
+
+Prometheus targets represent how Prometheus extracts metrics from a different resource. In many cases, the metrics are exposed by the services themselves, such as Kubernetes. In this case, Prometheus collects metrics directly. But in some instances, like in unexposed services, Prometheus has to use exporters 
+
+ 
+
+Metric Types 
+
+The client libraries of Prometheus offer four core types of metrics. However, the Prometheus server does not currently save these metrics as different data types. Instead, it flattens all information into an untyped time series. 
+
+Counter 
+
+This is a cumulative metric. It represents a single monotonically-increasing counter, and its value can either increase or be reset to zero on restart. 
+
+There are several use cases that suit counter metrics. You can, for example, use it to represent the number of served requests, errors, or completed tasks. You should never use counters to expose values that can decrease, like the number of running processes. 
+
+Gauge 
+
+This metric represents one numerical value, which can arbitrarily go down and up. A gauge is often used to measure values like current memory usage or temperatures. 
+
+Histogram 
+
+A histogram samples observations, such as request durations or response sizes. It then counts the observations in a configurable bucket. A histogram can also provide a total sum of all the observed values. 
+
+Summary 
+
+A summary can sample observations, such as request durations and response sizes. Additionally, it can provide a total count of the observations as well as a total sum of all observed values. It can calculate configurable quantiles over a sliding time window.
+
+
+
 
 
 
